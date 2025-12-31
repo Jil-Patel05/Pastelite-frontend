@@ -1,6 +1,6 @@
 import axios from "axios";
 
-export const backbaseURL = "https://pastelite-backend-1.onrender.com";
+export const backbaseURL = "https://pastelite-backend.vercel.app/";
 export const frontbaseURL = "http://localhost:3000";
 
 const API = axios.create({
